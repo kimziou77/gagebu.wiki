@@ -3,7 +3,7 @@
 
 ## [가계부 REST API 데모서버](http://kimyo.ga)
 
-저장소 사용 방법
+## 저장소 사용 방법
 ```
 git clone https://github.com/kimziou77/gagebu.git
 cd gagebu
