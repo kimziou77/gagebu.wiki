@@ -3,6 +3,9 @@
 
 ## [가계부 REST API 데모서버](http://kimyo.ga)
 
+### ERD
+![image](https://user-images.githubusercontent.com/41179265/193021828-1ed6e7d8-b268-4fea-b681-5bf569d67e40.png)
+
 ## 저장소 사용 방법
 ```
 git clone https://github.com/kimziou77/gagebu.git
