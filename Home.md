@@ -9,6 +9,7 @@
 ## 저장소 사용 방법
 ```
 git clone https://github.com/kimziou77/gagebu.git
+git submodule update --init --recursive
 cd gagebu
 docker-compose up -d
 ```
