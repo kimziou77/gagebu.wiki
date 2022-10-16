@@ -13,3 +13,5 @@ git submodule update --init --recursive
 cd gagebu
 docker-compose up -d
 ```
+### 이메일 인증
+![image](https://user-images.githubusercontent.com/41179265/196014384-2652b739-c786-46f5-9f78-98dc5dca056b.png)
